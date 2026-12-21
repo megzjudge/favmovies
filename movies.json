@@ -1005,6 +1005,50 @@
       ]
     },
     {
+      "title": "Ghost Rider",
+      "flag": "🇺🇸",
+      "country": "US",
+      "runtime": "110 min",
+      "years": [
+        2007
+      ],
+      "genres": [
+        "Rebellion Adventure",
+        "High-Stakes Action",
+        "Existential Drama",
+        "Magical Realism",
+        "Picaresque",
+        "Film Noir"
+      ],
+      "categories": [
+        "Disagreeableness"
+      ],
+      "image": "images/ghost_rider.jpg",
+      "imageAlt": "Ghost Rider",
+      "links": [
+        {
+          "url": "https://www.justwatch.com/au/movie/ghost-rider-extended-cut",
+          "icon": "images/justwatch.png",
+          "alt": "Ghost Rider on JustWatch"
+        },
+        {
+          "url": "https://www.imdb.com/title/tt0259324/",
+          "icon": "images/imdb.png",
+          "alt": "Ghost Rider on IMDB"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghost_Rider_(2007_film)",
+          "icon": "images/wikipedia.png",
+          "alt": "Ghost Rider on Wikipedia"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nu6R7ypaz5g",
+          "icon": "images/youtube.png",
+          "alt": "Ghost Rider Trailer on Youtube"
+        }
+      ]
+    },
+    {
       "title": "Enter the Void",
       "flag": "🇫🇷",
       "country": "FR",
